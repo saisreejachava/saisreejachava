@@ -120,15 +120,11 @@
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saisreejachava&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c4b5fd" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saisreejachava&theme=midnight-purple&hide_border=true&background=0d1117&ring=7c3aed&fire=a855f7&currStreakLabel=c4b5fd" width="48%" />
+<p>
+ <img src="https://github-readme-streak-stats.herokuapp.com/?user=saisreejachava&theme=midnight-purple&hide_border=true&background=0d1117&ring=7c3aed&fire=a855f7&currStreakLabel=c4b5fd" width="48%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saisreejachava&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&text_color=c4b5fd" width="48%" />
-</p>
+
 
 ---
 
