@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SaiSreejaChava&style=for-the-badge&color=7c3aed" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=saisreejachava&style=for-the-badge&color=7c3aed" alt="Profile Views" />
 </p>
 
 ---
@@ -92,7 +92,7 @@
 - Processed **1M+ simulated orders**; benchmarked microsecond-level per-operation latency with p95/p99 tail analysis
 - Profiled hot paths and memory allocations to reduce matching latency under burst workloads
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaiSreejaChava)
+[![View Repo](https://img.shields.io/badge/View%20Repo-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saisreejachava)
 
 ---
 
@@ -104,7 +104,7 @@
 - Supported **10+ simultaneous peers** with stable throughput and robust connection lifecycle management
 - Improved transfer reliability by **40%** under packet loss and intermittent connectivity
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaiSreejaChava)
+[![View Repo](https://img.shields.io/badge/View%20Repo-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saisreejachava)
 
 ---
 
@@ -115,19 +115,19 @@
 - Improved throughput by **2×** via caching and optimized serialization; reduced p95 latency under load
 - Designed **horizontally scalable, fault-tolerant** architecture with health checks and graceful degradation
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-5b21b6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaiSreejaChava)
+[![View Repo](https://img.shields.io/badge/View%20Repo-5b21b6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saisreejachava)
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SaiSreejaChava&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c4b5fd" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaiSreejaChava&theme=midnight-purple&hide_border=true&background=0d1117&ring=7c3aed&fire=a855f7&currStreakLabel=c4b5fd" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=saisreejachava&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c4b5fd" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saisreejachava&theme=midnight-purple&hide_border=true&background=0d1117&ring=7c3aed&fire=a855f7&currStreakLabel=c4b5fd" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiSreejaChava&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&text_color=c4b5fd" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saisreejachava&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=7c3aed&text_color=c4b5fd" width="48%" />
 </p>
 
 ---
@@ -147,7 +147,7 @@
   <a href="https://linkedin.com/in/saisreejachava">
     <img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/SaiSreejaChava">
+  <a href="https://github.com/saisreejachava">
     <img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="mailto:chavasaisreeja2002@gmail.com">
